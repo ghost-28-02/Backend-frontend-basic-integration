@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///Users/sachinchoudhary/Developer/coding/Web_Dev.nosync/Backend%20Development%20%2B%20Express%20-%20I/code/Project/frontend/src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 256, height: 256 }\n"],"names":[],"mappings":";;;;AAAA;;uCACe;IAAE,KAAA,qQAAG;IAAE,OAAO;IAAK,QAAQ;AAAI"}}]
+}
